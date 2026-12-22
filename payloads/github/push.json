@@ -1,0 +1,31 @@
+{
+  "ref": "refs/heads/main",
+  "before": "0000000000000000000000000000000000000000",
+  "after": "1234567890abcdef1234567890abcdef12345678",
+  "repository": {
+    "id": 123456789,
+    "name": "example-repo",
+    "full_name": "octocat/example-repo",
+    "private": false,
+    "html_url": "https://github.com/octocat/example-repo"
+  },
+  "pusher": {
+    "name": "octocat",
+    "email": "octocat@example.com"
+  },
+  "commits": [
+    {
+      "id": "1234567890abcdef1234567890abcdef12345678",
+      "message": "feat: add webhook payload example",
+      "timestamp": "2026-01-01T12:00:00Z",
+      "author": {
+        "name": "The Octocat",
+        "email": "octocat@example.com",
+        "username": "octocat"
+      },
+      "added": ["README.md"],
+      "removed": [],
+      "modified": []
+    }
+  ]
+}

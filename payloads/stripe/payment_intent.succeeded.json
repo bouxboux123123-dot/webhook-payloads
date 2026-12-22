@@ -1,0 +1,18 @@
+{
+  "id": "evt_1Example0000000000000000",
+  "object": "event",
+  "api_version": "2024-06-20",
+  "created": 1767268800,
+  "type": "payment_intent.succeeded",
+  "data": {
+    "object": {
+      "id": "pi_3Example0000000000000000",
+      "object": "payment_intent",
+      "amount": 2000,
+      "currency": "usd",
+      "status": "succeeded",
+      "customer": "cus_Example00000000",
+      "payment_method": "pm_1Example0000000000000000"
+    }
+  }
+}

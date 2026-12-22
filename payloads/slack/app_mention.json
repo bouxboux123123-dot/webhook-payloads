@@ -1,0 +1,16 @@
+{
+  "token": "example_verification_token",
+  "team_id": "T0001",
+  "api_app_id": "A0001",
+  "event": {
+    "type": "app_mention",
+    "user": "U0123456789",
+    "text": "<@U0BOT12345> status",
+    "ts": "1767268800.000100",
+    "channel": "C0123456789",
+    "event_ts": "1767268800.000100"
+  },
+  "type": "event_callback",
+  "event_id": "Ev0123456789",
+  "event_time": 1767268800
+}

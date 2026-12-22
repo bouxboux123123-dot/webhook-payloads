@@ -1,0 +1,26 @@
+name: Validate JSON Payloads
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate all JSON files
+        run: |
+          python3 -c '
+          import json, pathlib, sys
+          files = list(pathlib.Path("payloads").rglob("*.json"))
+          if not files:
+              print("No JSON files found in payloads/")
+              sys.exit(1)
+          for f in files:
+              with f.open(encoding="utf-8") as fp:
+                  json.load(fp)
+              print(f"OK: {f}")
+          '
